@@ -1,0 +1,15 @@
+{
+  "build": "2qm3-233dde",
+  "stack": [
+    "bash",
+    "php",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 509,
+  "rev": "d76g-13eb"
+}
